@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
 title: "WaveletFusion"
+license: MIT
 authors:
   - {family-names: Panchananam, given-names: Lakshmi Srinivas}
   - {family-names: Chandaliya, given-names: Praveen Kumar}
