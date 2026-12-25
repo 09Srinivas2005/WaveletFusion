@@ -1,0 +1,18 @@
+# Versions marked == were printed in the original notebooks' install logs.
+# torch/torchvision versions were not recorded. torchvision must still accept resnet18(True).
+torch
+torchvision
+numpy==1.26.4
+pandas
+scikit-learn==1.5.1
+scikit-image==0.24.0
+matplotlib
+seaborn==0.13.2
+opencv-python-headless==4.10.0.84
+pillow
+PyWavelets==1.6.0
+albumentations==1.4.11
+lime==0.2.0.1
+ptflops==0.7.3
+fvcore
+tqdm

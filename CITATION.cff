@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "WaveletFusion"
+authors:
+  - {family-names: Panchananam, given-names: Lakshmi Srinivas}
+  - {family-names: Chandaliya, given-names: Praveen Kumar}
+  - {family-names: Akhtar, given-names: Zahid}
+  - {family-names: Upla, given-names: Kishor}
+  - {family-names: Ramachandra, given-names: Raghavendra}
+preferred-citation:
+  type: article
+  title: "WaveletFusion: enhancing plant leaf disease classification with multi-scale feature extraction and explainable AI"
+  authors:
+    - {family-names: Panchananam, given-names: Lakshmi Srinivas}
+    - {family-names: Chandaliya, given-names: Praveen Kumar}
+    - {family-names: Akhtar, given-names: Zahid}
+    - {family-names: Upla, given-names: Kishor}
+    - {family-names: Ramachandra, given-names: Raghavendra}
+  journal: "Expert Systems with Applications"
+  volume: 285
+  start: 127947
+  year: 2025
+  doi: "10.1016/j.eswa.2025.127947"
